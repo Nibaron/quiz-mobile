@@ -1,0 +1,6 @@
+node_modules/
+android/
+ios/
+coverage/
+src/api/schema.d.ts
+src/assets/covers/index.ts
